@@ -9,7 +9,7 @@ RUN apt-get update && apt-get install -y unzip wget && \
     rm /tmp/glassfish.zip && \
     apt-get clean && rm -rf /var/lib/apt/lists/*
 
-COPY lalos.war ${GLASSFISH_HOME}/glassfish/domains/domain1/autodeploy/
+COPY lalos.war ${GLASSFISH_HOME}/glassfish/domains/domain1/autodeploy/ROOT.war
 
 EXPOSE 8080
 
